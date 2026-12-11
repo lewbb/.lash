@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>.lash | Produtos para lash</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Mr+Dafoe&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{--bg:#0b0509;--panel:#170a12;--panel2:#22101b;--ink:#fbeff5;--muted:#b99aab;--pink:#ff3d9a;--soft:#ff8cc6;--line:#4a1a35;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:radial-gradient(900px 500px at 80% -5%,#3a0d28 0,transparent 70%),var(--bg);color:var(--ink);font:400 16px/1.6 Jost,system-ui,sans-serif}
+a{color:inherit}button{font:inherit;cursor:pointer}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;margin:0;line-height:1.05;letter-spacing:.01em}
+.script{font-family:"Mr Dafoe","Brush Script MT",cursive;color:var(--pink);text-shadow:0 0 18px rgba(255,61,154,.7);font-weight:400}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--soft);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(11,5,9,.92);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font:400 32px Anton,sans-serif;text-decoration:none;color:var(--pink);text-shadow:0 0 14px rgba(255,61,154,.6)}
+nav{display:flex;align-items:center;gap:20px}nav a{text-decoration:none;color:var(--muted);font-size:15px}
+.btn{background:var(--pink);color:#fff;border:0;border-radius:10px;padding:12px 24px;font-weight:500;text-decoration:none;display:inline-block;box-shadow:0 0 20px rgba(255,61,154,.45)}
+.btn:hover{filter:brightness(1.1)}.btn:disabled{opacity:.4;box-shadow:none;cursor:default}
+.btn.out{background:transparent;border:1.5px solid var(--pink);box-shadow:none}
+.btn.sm{padding:6px 14px;font-size:14px;box-shadow:none}
+.pill{border:1px solid var(--pink);background:transparent;color:var(--ink);border-radius:999px;padding:6px 16px;font-size:15px}
+.hero{padding:70px 0 56px;text-align:center}
+.bar{display:inline-block;background:var(--pink);color:#fff;font:400 22px Anton,sans-serif;padding:4px 22px;transform:skew(-8deg);margin-bottom:18px}
+.hero h1{font-size:clamp(54px,12vw,128px);text-shadow:0 4px 0 #000,0 0 30px rgba(255,61,154,.35)}
+.hero .script{font-size:clamp(36px,7vw,70px);display:block;margin-top:-6px;transform:rotate(-3deg)}
+.box{display:inline-flex;align-items:center;gap:18px;border:2px solid var(--pink);border-radius:18px;padding:14px 28px;margin:34px 0 26px;box-shadow:0 0 24px rgba(255,61,154,.35),inset 0 0 18px rgba(255,61,154,.15);text-align:left}
+.box svg{width:54px;height:54px;color:var(--pink);flex:none}
+.box b{font:400 40px/1 Anton,sans-serif;color:var(--soft);display:block}
+.box span{color:var(--muted);font-size:15px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.perks{border-block:1px solid var(--line);background:var(--panel)}
+.perks .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-block:20px}
+.perk{display:flex;gap:12px;align-items:center;font-size:15px}.perk svg{width:30px;height:30px;color:var(--pink);flex:none}
+.perk b{display:block;color:var(--soft);font-weight:500}
+section{padding:60px 0}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 26px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.pill[aria-pressed="true"]{background:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{border-color:var(--pink)}
+.ph{aspect-ratio:1;background:linear-gradient(135deg,#3a0d28,#1a0913);display:grid;place-items:center;position:relative;font:400 80px Anton,sans-serif;color:var(--pink);text-shadow:0 0 20px rgba(255,61,154,.6)}
+.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.tag{position:absolute;top:10px;left:10px;background:var(--pink);color:#fff;font:400 14px Anton,sans-serif;padding:2px 12px;border-radius:6px;z-index:1;text-shadow:none}
+.info{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.info h3{font-size:22px}.info p{margin:0;color:var(--muted);font-size:14px;flex:1}
+.price{font:400 26px Anton,sans-serif;color:var(--soft)}
+select,input,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--ink);font:inherit;font-size:15px}
+label{display:grid;gap:4px;font-size:14px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.sec2{background:var(--panel);border-block:1px solid var(--line)}
+.quote{border-left:3px solid var(--pink);padding-left:16px;margin:0 0 20px}.quote p{margin:0 0 4px;font-size:18px}.quote cite{color:var(--muted);font-size:14px;font-style:normal}
+form{display:grid;gap:12px}
+.map{display:block;border:1px solid var(--pink);border-radius:14px;padding:20px;text-decoration:none;margin-top:18px}
+footer{padding:34px 0 90px;text-align:center;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .script{font-size:30px;display:block}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#1fa855;color:#fff;border-radius:999px;padding:12px 20px;font-weight:500;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.5)}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(410px,100%);background:var(--panel);z-index:50;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column;border-left:1px solid var(--pink);padding-top:env(safe-area-inset-top,0px)}
+.drawer.open{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line)}.dh h2{font-size:30px;margin:0}
+.items{flex:1;overflow:auto;padding:8px 20px}
+.it{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.it small{display:block;color:var(--muted)}
+.q{display:flex;align-items:center;gap:8px;margin-top:6px}.q button{width:28px;height:28px;border-radius:50%;border:1px solid var(--pink);background:none;color:var(--ink)}
+.df{padding:16px 20px calc(16px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:10px}
+.tot{display:flex;justify-content:space-between;font:400 26px Anton,sans-serif;color:var(--soft)}
+.empty{color:var(--muted);text-align:center;padding:30px 0}
+.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.8);display:none;overflow:auto;padding:20px}
+.modal.open{display:block}
+.panel{max-width:760px;margin:0 auto;background:var(--panel);border:1px solid var(--pink);border-radius:16px;padding:22px}
+.panel h2{font-size:34px}.panel h3{font-size:22px;margin:22px 0 10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row div:last-child{display:flex;gap:6px;flex:none}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fg .full{grid-column:1/-1}
+.msg{color:var(--soft);font-size:14px;min-height:20px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:760px){.two,.fg{grid-template-columns:1fr}.perks .wrap{grid-template-columns:1fr}nav a.hide{display:none}.box{padding:12px 18px}.box b{font-size:32px}}
+.sum{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:14px;color:var(--muted)}
+.pix{display:grid;gap:6px;border:1px dashed var(--pink);border-radius:10px;padding:10px 12px;font-size:14px}.pix[hidden]{display:none}.pix span{word-break:break-all;color:var(--soft)}.pix small{color:var(--muted)}
+.info p.stk{flex:none;color:var(--soft);font-size:13px}.info p.stk.out{color:var(--muted)}
+.faq{max-width:760px}details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-size:18px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--pink);font-size:24px;line-height:1}details[open] summary::after{content:"−"}details p{margin:10px 0 0;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#topo">.lash</a>
+<nav><a class="hide" href="#produtos">Produtos</a><a class="hide" href="#sobre">Sobre</a><a class="hide" href="#faq">Dúvidas</a><a class="hide" href="#contato">Contato</a>
+<button class="pill" id="adminBtn" hidden>Painel da lojista</button><button class="pill" id="open">Sacola (<span id="count">0</span>)</button></nav></div></header>
+
+<main id="topo">
+<div class="wrap hero">
+<span class="bar">NOVIDADES</span>
+<h1>Tudo para o seu LASH<span class="script">na hora que você quiser</span></h1>
+<div class="box"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M24 12v12l8 5"/></svg>
+<div><b>Loja aberta 24h</b><span>Retirada seg a sáb, 8h às 18h · Carambeí e Castro</span></div></div>
+<div class="cta"><a class="btn" href="#produtos">Ver produtos</a><a class="btn out" href="#contato">Falar com a loja</a></div>
+</div>
+<div class="perks"><div class="wrap">
+<div class="perk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M16 27S4 19 4 11a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 16-12 16z"/></svg><div><b>Produtos selecionados</b>Para lash designers e clientes</div></div>
+<div class="perk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M6 11h20l-2 17H8z"/><path d="M11 11a5 5 0 0 1 10 0"/></svg><div><b>Compre pelo site</b>Monte a sacola e finalize</div></div>
+<div class="perk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18V8H3zM21 13h5l3 4v3h-8"/><circle cx="9" cy="23" r="2.5"/><circle cx="24" cy="23" r="2.5"/></svg><div><b>Retirada ou entrega</b>Carambeí e Castro</div></div>
+</div></div>
+
+<section id="produtos"><div class="wrap"><h2>Produtos</h2><p class="sub">Escolha a variação e adicione à sacola.</p>
+<div class="filters" id="filters" role="group" aria-label="Categorias"></div><div class="grid" id="grid"></div></div></section>
+
+<section class="sec2" id="sobre"><div class="wrap two">
+<div><h2>Sobre a .lash</h2><p class="sub">Há 1 ano com produtos para lash em Carambeí.</p><p>Texto da história da loja a confirmar com a cliente.</p>
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=Carambe%C3%AD+PR" target="_blank" rel="noopener"><b>Visite a loja</b><br>Carambeí, PR · Seg a sáb, 8h às 18h<br><small>Abrir no Google Maps</small></a></div>
+<div><h2>Clientes</h2><p class="sub">Depoimentos de exemplo, trocar pelos reais.</p>
+<blockquote class="quote"><p>Comprei de madrugada e retirei no dia seguinte. Muito prático.</p><cite>Cliente, Carambeí</cite></blockquote>
+<blockquote class="quote"><p>Produtos de qualidade e entrega rápida em Castro.</p><cite>Lash designer, Castro</cite></blockquote></div>
+</div></section>
+
+<section id="faq"><div class="wrap faq"><h2>Dúvidas frequentes</h2><p class="sub">Respostas rápidas para comprar sem esperar atendimento.</p>
+<details><summary>Como faço um pedido?</summary><p>Escolha os produtos, monte a sacola e toque em Finalizar pelo WhatsApp. O pedido chega pronto para a loja confirmar.</p></details>
+<details><summary>Quais são as formas de pagamento?</summary><p>Pix, com a chave que aparece na sacola. Outras formas podem ser combinadas pelo WhatsApp.</p></details>
+<details><summary>Como funcionam a entrega e a retirada?</summary><p>Entregamos em Carambeí e Castro, com o frete calculado na sacola. Você também pode retirar na loja de segunda a sábado, das 8h às 18h.</p></details>
+<details><summary>E se um produto estiver esgotado?</summary><p>Ele aparece como esgotado no catálogo. Chame a loja no WhatsApp para saber quando volta.</p></details>
+<details><summary>Posso trocar ou devolver um produto?</summary><p>Fale com a loja pelo WhatsApp e resolvemos cada caso com você.</p></details>
+</div></section>
+
+<section id="contato"><div class="wrap two">
+<div><h2>Fale com a gente</h2><p class="sub">A mensagem chega direto no WhatsApp da loja.</p>
+<form id="cform"><label>Nome<input name="n" required autocomplete="name"></label><label>Mensagem<textarea name="m" rows="4" required></textarea></label><button class="btn" type="submit">Enviar pelo WhatsApp</button></form></div>
+<div><h2>Acompanhe</h2><p class="sub">Promoções, lançamentos e novidades no Instagram.</p><a class="btn out" id="ig" href="https://instagram.com/" target="_blank" rel="noopener">Abrir Instagram</a></div>
+</div></section>
+</main>
+
+<footer><span class="script">Feita para você, com amor</span>© .lash · Carambeí, PR<br><a href="#" id="loginLink">Área da lojista</a></footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+<div class="modal" id="lmodal"><div class="panel" style="max-width:420px"><h2>Área da lojista</h2><form id="lform"><label>E-mail<input name="e" type="email" required autocomplete="username"></label><label>Senha<input name="s" type="password" required autocomplete="current-password"></label><p class="msg" id="lmsg"></p><div style="display:flex;gap:8px"><button class="btn" type="submit">Entrar</button><button class="btn out" type="button" id="lclose">Cancelar</button></div></form></div></div>
+<aside class="drawer" id="drawer" aria-hidden="true"><div class="dh"><h2>Sua sacola</h2><button class="pill" id="close">Fechar</button></div>
+<div class="items" id="items"></div>
+<div class="df"><label>Como prefere receber?<select id="ship"></select></label><small id="freeNote" style="color:var(--soft)"></small>
+<div class="sum" id="sum"></div>
+<div class="tot"><span>Total</span><span id="total">R$ 0,00</span></div>
+<div class="pix" id="pix" hidden><b>Pagamento por Pix</b><span id="pixKey"></span><button class="btn sm out" id="copyPix" type="button">Copiar chave Pix</button><small>Envie o comprovante no WhatsApp ao finalizar.</small></div>
+<button class="btn" id="checkout">Finalizar pelo WhatsApp</button></div></aside>
+
+<div class="modal" id="modal"><div class="panel">
+<div class="row" style="border:0"><h2>Painel da lojista</h2><button class="pill" id="mclose">Fechar</button></div>
+<p class="msg" id="msg"></p>
+<h3>Produtos</h3><div id="plist"></div>
+<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn sm" id="newP">Novo produto</button><button class="btn sm out" id="seed" hidden>Importar produtos de exemplo</button></div>
+<form id="pform" hidden><h3 id="ft">Novo produto</h3><div class="fg">
+<label>Nome<input name="n" required></label><label>Categoria<input name="c" required placeholder="Ex.: Fios"></label>
+<label>Preço (R$)<input name="p" type="number" step="0.01" min="0" required></label><label>Selo (opcional)<input name="t" placeholder="Mais vendido, Lançamento"></label>
+<label class="full">Descrição<textarea name="d" rows="2"></textarea></label>
+<label class="full">Variações, separadas por vírgula<input name="v" placeholder="Ex.: 5 ml, 10 ml"></label>
+<label class="full">Foto<input name="f" type="file" accept="image/*"></label>
+<label>Estoque (vazio = sem controle)<input name="s" type="number" min="0" step="1"></label><label><span>Visível na loja</span><select name="a"><option value="1">Sim</option><option value="0">Não (esgotado)</option></select></label></div>
+<div style="display:flex;gap:8px;margin-top:14px"><button class="btn" type="submit">Salvar produto</button><button class="btn out" type="button" id="cancel">Cancelar</button></div></form>
+<h3>Contato da loja</h3>
+<form id="cfg"><div class="fg"><label>WhatsApp (DDI+DDD+número)<input name="w" placeholder="5542999999999"></label><label>Link do Instagram<input name="i" placeholder="https://instagram.com/..."></label>
+<label class="full">Chave Pix (CPF, CNPJ, e-mail, telefone ou aleatória)<input name="pk"></label>
+<label>Frete Carambeí (R$)<input name="f1" type="number" min="0" step="0.01"></label><label>Frete Castro (R$)<input name="f2" type="number" min="0" step="0.01"></label>
+<label class="full">Frete grátis em compras acima de (R$, vazio = nunca)<input name="f3" type="number" min="0" step="0.01"></label></div>
+<button class="btn sm" style="margin-top:12px" type="submit">Salvar contato</button></form>
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+// Cole aqui a URL e a chave "anon public" do seu projeto (Settings > API). Nunca use a service_role.
+var SUPA_URL="https://ibcvsbqjbhorvzlixsrz.supabase.co",SUPA_KEY="sb_publishable_j4D7mQ1HWJxWqfiPiib5Iw_S8v2Oq5_";
+var DEF=[
+{n:"Cola para extensão",c:"Colas",p:49.9,d:"Secagem rápida, ideal para uso diário.",v:["5 ml","10 ml"],t:"Mais vendido"},
+{n:"Fios fio a fio",c:"Fios",p:39.9,d:"Fios macios e leves, acabamento natural.",v:["Curvatura C","Curvatura D"],t:"Lançamento"},
+{n:"Fios volume russo",c:"Fios",p:44.9,d:"Leques prontos para volume sofisticado.",v:["0.07 · 10 mm","0.07 · 12 mm"]},
+{n:"Pinça de precisão",c:"Acessórios",p:34.9,d:"Ponta fina para isolamento e aplicação.",v:["Reta","Curva"]},
+{n:"Removedor de cola",c:"Cuidados",p:29.9,d:"Remove extensões com delicadeza.",v:["Gel","Creme"]},
+{n:"Shampoo de cílios",c:"Cuidados",p:24.9,d:"Higiene diária para prolongar a durabilidade.",v:["100 ml"]},
+{n:"Fita micropore",c:"Acessórios",p:12.9,d:"Fixação suave e hipoalergênica.",v:["Rosa","Branca"]},
+{n:"Kit iniciante",c:"Kits",p:189.9,d:"Tudo para começar a trabalhar com lash.",v:["Fio a fio","Volume"],t:"Mais vendido"}];
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function brl(v){return "R$ "+Number(v).toFixed(2).replace(".",",")}
+var P=DEF.map(function(x,i){return Object.assign({id:"demo"+i,a:1},x)}),cfg={w:"5542999999999",i:"https://instagram.com/",pix:"",f1:"",f2:"",f3:""},cat="Todos",cart=[],db=null,assets=null,editing=null,isAdmin=false;
+function chips(){var cs=["Todos"].concat(P.filter(function(x){return x.a!==0}).map(function(x){return x.c}).filter(function(c,i,a){return a.indexOf(c)===i}));
+if(cs.indexOf(cat)<0)cat="Todos";
+$("filters").innerHTML=cs.map(function(c){return '<button class="pill" aria-pressed="'+(c===cat)+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join("")}
+function grid(){$("grid").innerHTML=P.filter(function(x){return x.a!==0&&(cat==="Todos"||x.c===cat)}).map(function(x){var v=(x.v&&x.v.length)?x.v:["Único"];
+return '<article class="card"><div class="ph">'+(x.t?'<span class="tag">'+esc(x.t)+'</span>':'')+(x.img?'<img alt="'+esc(x.n)+'" src="'+esc(x.img)+'">':esc(x.n.charAt(0)))+'</div><div class="info"><h3>'+esc(x.n)+'</h3><p>'+esc(x.d)+'</p>'+
+'<select aria-label="Variação" id="v-'+esc(x.id)+'">'+v.map(function(o){return '<option>'+esc(o)+'</option>'}).join("")+'</select><div class="price">'+brl(x.p)+'</div>'+stk(x)+'<button class="btn add" data-id="'+esc(x.id)+'"'+(st(x)===0?' disabled':'')+'>'+(st(x)===0?'Esgotado':'Adicionar à sacola')+'</button></div></article>'}).join("")}
+function draw(){var n=0,t=0;$("items").innerHTML=cart.length?cart.map(function(l,i){n+=l.q;t+=l.q*l.p;return '<div class="it"><div>'+esc(l.n)+'<small>'+esc(l.v)+'</small><div class="q"><button data-m="'+i+'" aria-label="Diminuir">−</button>'+l.q+'<button data-a="'+i+'" aria-label="Aumentar">+</button></div></div><div>'+brl(l.q*l.p)+'</div></div>'}).join(""):'<p class="empty">Sua sacola está vazia. Escolha um produto para começar.</p>';
+$("count").textContent=n;var fr=shipCost(t);$("sum").innerHTML=cart.length?'<span>Produtos</span><span>'+brl(t)+'</span><span>Frete</span><span>'+(fr===null?'a combinar':fr===0?'Grátis':brl(fr))+'</span>':'';$("total").textContent=brl(t+(fr||0));$("pix").hidden=!(cart.length&&cfg.pix);$("checkout").disabled=!cart.length}
+function links(){shipOpts();var w=String(cfg.w||"").replace(/\D/g,"");$("wa").href="https://wa.me/"+w+"?text="+encodeURIComponent("Olá! Vim pelo site da .lash.");$("ig").href=/^https:\/\//.test(cfg.i||"")?cfg.i:"https://instagram.com/"}
+function st(x){var n=parseInt(x.s,10);return isNaN(n)?null:n}
+function stk(x){var s=st(x);return s===0?'<p class="stk out">Esgotado</p>':(s!=null&&s<=3?'<p class="stk">Últimas '+s+' unidades</p>':'')}
+function qty(id){return cart.filter(function(l){return l.id===id}).reduce(function(a,l){return a+l.q},0)}
+function shipCost(t){var i=$("ship").selectedIndex;if(i<1)return 0;var v=i===1?cfg.f1:cfg.f2;if(v===""||v==null||isNaN(Number(v)))return null;if(Number(cfg.f3)>0&&t>=Number(cfg.f3))return 0;return Number(v)}
+function shipOpts(){var s=$("ship"),i=s.selectedIndex;function lab(n,v){return n+" · "+((v===""||v==null||isNaN(Number(v)))?"frete a combinar":brl(Number(v)))}
+s.innerHTML=["Retirada na loja (Carambeí) · grátis",lab("Entrega em Carambeí",cfg.f1),lab("Entrega em Castro",cfg.f2)].map(function(o){return "<option>"+esc(o)+"</option>"}).join("");
+s.selectedIndex=i<0?0:i;$("pixKey").textContent=cfg.pix||"";$("freeNote").textContent=Number(cfg.f3)>0?"Frete grátis em compras acima de "+brl(cfg.f3):""}
+function openD(o){$("drawer").classList.toggle("open",o);$("drawer").setAttribute("aria-hidden",!o)}
+function msg(t){$("msg").textContent=t||""}
+function plist(){$("seed").hidden=!(P.length&&String(P[0].id).indexOf("demo")===0);
+$("plist").innerHTML=P.map(function(x){return '<div class="row"><div>'+esc(x.n)+' · '+brl(x.p)+(x.a===0?' · oculto':'')+(st(x)!=null?' · estoque '+st(x):'')+'</div><div><button class="btn sm out" data-e="'+esc(x.id)+'">Editar</button><button class="btn sm out" data-x="'+esc(x.id)+'">Excluir</button></div></div>'}).join("")||'<p class="empty">Nenhum produto ainda.</p>'}
+function render(){chips();grid();links();draw();if(isAdmin)plist()}
+document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var d=b.dataset;
+if(d.c){cat=d.c;chips();grid()}
+else if(b.classList.contains("add")){var x=P.filter(function(p){return p.id===d.id})[0],v=$("v-"+x.id).value,f=cart.filter(function(l){return l.id===x.id&&l.v===v})[0];var s=st(x);if(s!=null&&qty(x.id)>=s){b.textContent="Limite do estoque";return}f?f.q++:cart.push({id:x.id,n:x.n,v:v,p:x.p,q:1});draw();openD(true)}
+else if(d.a){var l=cart[d.a],pr=P.filter(function(p){return p.id===l.id})[0],s2=pr?st(pr):null;if(s2==null||qty(l.id)<s2)l.q++;draw()}
+else if(d.m){if(--cart[d.m].q<1)cart.splice(d.m,1);draw()}
+else if(d.e)edit(d.e)
+else if(d.x){if(b.dataset.ok){del(d.x)}else{b.dataset.ok=1;b.textContent="Confirmar?"}}});
+$("ship").onchange=draw;$("copyPix").onclick=function(){try{navigator.clipboard.writeText(cfg.pix).then(function(){$("copyPix").textContent="Chave copiada!"})}catch(e){}};
+$("open").onclick=function(){openD(true)};$("close").onclick=function(){openD(false)};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){openD(false);$("modal").classList.remove("open")}});
+$("checkout").onclick=function(){var t=0,m="Olá! Quero fazer um pedido na .lash:\n\n"+cart.map(function(l){t+=l.q*l.p;return l.q+"x "+l.n+" ("+l.v+") - "+brl(l.q*l.p)}).join("\n")+"\n\nProdutos: "+brl(t)+"\nFrete: "+(shipCost(t)===null?"a combinar":brl(shipCost(t)))+"\nTotal: "+brl(t+(shipCost(t)||0))+"\nRecebimento: "+$("ship").value+"\nPagamento: "+(cfg.pix?"Pix":"a combinar");
+window.open("https://wa.me/"+String(cfg.w).replace(/\D/g,"")+"?text="+encodeURIComponent(m),"_blank")};
+$("cform").onsubmit=function(e){e.preventDefault();var f=e.target;window.open("https://wa.me/"+String(cfg.w).replace(/\D/g,"")+"?text="+encodeURIComponent("Olá, sou "+f.n.value+". "+f.m.value),"_blank")};
+// ---- painel da lojista
+function showForm(on){$("pform").hidden=!on}
+function edit(id){var x=P.filter(function(p){return p.id===id})[0],f=$("pform");editing=id;$("ft").textContent="Editar produto";
+f.n.value=x.n;f.c.value=x.c;f.p.value=x.p;f.t.value=x.t||"";f.d.value=x.d||"";f.v.value=(x.v||[]).join(", ");f.a.value=x.a===0?"0":"1";f.f.value="";f.s.value=(x.s==null?"":x.s);showForm(true);f.scrollIntoView()}
+$("newP").onclick=function(){editing=null;$("pform").reset();$("ft").textContent="Novo produto";showForm(true)};
+$("cancel").onclick=function(){showForm(false)};
+async function del(id){try{var r=await sb.from("products").delete().eq("id",id);if(r.error)throw r.error;msg("Produto excluído.");load()}catch(e){msg("Não foi possível excluir.")}}
+$("pform").onsubmit=async function(e){e.preventDefault();var f=e.target,old=editing?P.filter(function(p){return p.id===editing})[0]:{};
+var doc={n:f.n.value.trim(),c:f.c.value.trim(),p:parseFloat(f.p.value)||0,t:f.t.value.trim(),d:f.d.value.trim(),v:f.v.value.split(",").map(function(x){return x.trim()}).filter(Boolean),a:f.a.value==="0"?0:1,img:old.img||"",s:f.s.value===""?null:parseInt(f.s.value,10)};
+try{msg("Salvando...");
+if(f.f.files[0]){var file=f.f.files[0],ext=(file.name.split(".").pop()||"jpg").toLowerCase().replace(/[^a-z0-9]/g,""),path=Date.now()+"-"+Math.random().toString(36).slice(2,8)+"."+ext;
+var up=await sb.storage.from("produtos").upload(path,file,{contentType:file.type});if(up.error)throw up.error;doc.img=sb.storage.from("produtos").getPublicUrl(path).data.publicUrl}
+var upd=editing&&String(editing).indexOf("demo")!==0;
+var r=upd?await sb.from("products").update(doc).eq("id",editing):await sb.from("products").insert(doc);if(r.error)throw r.error;
+showForm(false);msg("Produto salvo. Já está na loja.");load()}catch(err){msg("Não foi possível salvar. Tente de novo.")}};
+$("seed").onclick=async function(){try{var rows=DEF.map(function(x){return Object.assign({a:1,img:"",s:null},x)});var r=await sb.from("products").insert(rows);if(r.error)throw r.error;msg("Produtos de exemplo importados.");load()}catch(e){msg("Não foi possível importar.")}};
+$("cfg").onsubmit=async function(e){e.preventDefault();var g=e.target,num=function(v){return v===""?null:Number(v)};try{var r=await sb.from("store_config").upsert({id:1,w:g.w.value.trim(),i:g.i.value.trim(),pix:g.pk.value.trim(),f1:num(g.f1.value),f2:num(g.f2.value),f3:num(g.f3.value)});if(r.error)throw r.error;msg("Contato salvo.");load()}catch(err){msg("Não foi possível salvar.")}};
+$("adminBtn").onclick=function(){$("cfg").w.value=cfg.w||"";$("cfg").i.value=cfg.i||"";$("cfg").pk.value=cfg.pix||"";$("cfg").f1.value=cfg.f1||"";$("cfg").f2.value=cfg.f2||"";$("cfg").f3.value=cfg.f3||"";plist();$("modal").classList.add("open")};
+$("mclose").onclick=function(){$("modal").classList.remove("open")};
+render();draw();
+// ---- Supabase
+var sb=null;
+async function load(){try{var a=await sb.from("products").select("*").order("n");
+if(!a.error&&a.data&&a.data.length){P=a.data}else if(!a.error){P=DEF.map(function(x,i){return Object.assign({id:"demo"+i,a:1},x)})}
+var c=await sb.from("store_config").select("*").eq("id",1).maybeSingle();if(c.data)cfg=Object.assign(cfg,c.data)}catch(e){}render()}
+async function checkAdmin(){try{var u=await sb.auth.getUser(),id=u.data&&u.data.user&&u.data.user.id;isAdmin=false;
+if(id){var r=await sb.from("admins").select("user_id").eq("user_id",id).maybeSingle();isAdmin=!!r.data}}catch(e){isAdmin=false}
+$("adminBtn").hidden=!isAdmin;$("loginLink").textContent=isAdmin?"Sair":"Área da lojista";load()}
+$("loginLink").onclick=function(e){e.preventDefault();if(isAdmin&&sb){sb.auth.signOut()}else{$("lmsg").textContent="";$("lmodal").classList.add("open")}};
+$("lclose").onclick=function(){$("lmodal").classList.remove("open")};
+$("lform").onsubmit=async function(e){e.preventDefault();if(!sb){$("lmsg").textContent="Supabase ainda não configurado.";return}
+var r=await sb.auth.signInWithPassword({email:e.target.e.value,password:e.target.s.value});
+if(r.error){$("lmsg").textContent="E-mail ou senha incorretos."}else{$("lmodal").classList.remove("open")}};
+if(window.supabase&&SUPA_URL.indexOf("SEU-PROJETO")<0){sb=supabase.createClient(SUPA_URL,SUPA_KEY);sb.auth.onAuthStateChange(function(){checkAdmin()});load()}
+</script>
+</body>
+</html>
